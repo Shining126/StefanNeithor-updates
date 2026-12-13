@@ -1,9 +1,13 @@
 {
-  "versionCode": 14,
-  "versionName": "1.9.4",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.4/app-debug.apk",
-  "changelog": "• Risolto il bug nella sezione AI per cui la foto o il PDF selezionato restavano visibili anche dopo il completamento del caricamento delle giacenze.\n• Aggiunta pulizia automatica dello stato di input e della cache temporanea della fotocamera al termine dell'inizializzazione o dell'aggiornamento stock.",
+  "versionCode": 15,
+  "versionName": "1.9.5",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.5/app-debug.apk",
+  "changelog": "• Nuova animazione di ingresso 3D al primo avvio: il logo dei diamanti prende profondità prospettica ruotando su 3 assi, si illumina di blu e la camera entra direttamente dentro il diamante zaffiro riempiendo lo schermo.\n• Nuova schermata di benvenuto e procedura guidata ridisegnata in stile Google Pixel (Material You), con forme organiche animate che compaiono, fluttuano e cambiano forma in tempo reale.\n• Rinnovato il wizard in 3 passaggi con indicatore di avanzamento a pillole, badge animati per ogni step, transizioni fluide e pulsanti pill in stile configurazione Pixel.",
   "history": [
+    {
+      "version": "1.9.4",
+      "notes": "• Risolto il bug nella sezione AI per cui la foto o il PDF selezionato restavano visibili anche dopo il completamento del caricamento delle giacenze.\n• Aggiunta pulizia automatica dello stato di input e della cache temporanea della fotocamera al termine dell'inizializzazione o dell'aggiornamento stock."
+    },
     {
       "version": "1.9.3",
       "notes": "• Aggiunta Modalità Debug con banner diagonale rosso 'DEBUG' in alto a destra (stile Flutter/Dart) e nuova scheda 'Debug' nella barra inferiore.\n• Aggiunto ispettore dati grezzi nella scheda Debug: risposta JSON grezza di Gemini (con tempi e HTTP status), version.json OTA, SharedPreferences e dump SQLite completo.\n• Aggiunti strumenti di test e azioni forzate in Debug (controllo OTA forzato, riavvio wizard iniziale, snapshot manuale, articoli di test, pulizia cache fotocamera e simulazione errori/crash).\n• Aggiunto menu a tendina 'Impostazioni avanzate' (chiuso di default) nelle Impostazioni per attivare/disattivare Debug Mode e registrazione log senza rischi di tocchi accidentali.\n• Potenziato il sistema di log su file con tracciamento delle operazioni riuscite (OK), visualizzatore integrato, copia negli appunti, esportazione .log e pulizia file."
