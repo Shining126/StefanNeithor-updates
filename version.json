@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.7/StefanNeithor-1.7.apk",
-  "changelog": "• Aggiunto sistema di recupero Snapshot nelle Impostazioni (salvataggio automatico da PDF con data e ora, consultazione storico e ripristino).\n• Aggiunto pulsante Svuota snapshot con pulizia spazio del database.\n• Risolto il bug della tastiera che copriva il campo URL nelle Impostazioni."
+  "versionCode": 8,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.2/StefanNeithor-1.2.apk",
+  "changelog": "• Risolto il crash all'avvio su dispositivi Android 15 e Samsung One UI (fix WindowInsetsController/DecorView).\n• Standardizzato il tema base dell'app per compatibilità tra diversi produttori.\n• Aggiunta schermata diagnostica di emergenza in caso di errore di avvio."
 }
