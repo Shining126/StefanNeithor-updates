@@ -1,6 +1,6 @@
 {
   "versionCode": 8,
   "versionName": "1.8",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.2/StefanNeithor-1.2.apk",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.8/StefanNeithor-1.8.apk",
   "changelog": "• Risolto il crash all'avvio su dispositivi Android 15 e Samsung One UI (fix WindowInsetsController/DecorView).\n• Standardizzato il tema base dell'app per compatibilità tra diversi produttori.\n• Aggiunta schermata diagnostica di emergenza in caso di errore di avvio."
 }
