@@ -1,6 +1,16 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.8.1/StefanNeithor-1.8.1.apk",
-  "changelog": "ENGLISH\n\nv1.8.1\n• Added \"Select All\" / \"None\" button in the Stock selection bar to quickly select or deselect all visible items.\n\nv1.8\n• Fixed startup crash on Android 15 and Samsung One UI devices (WindowInsetsController/DecorView fix).\n• Standardized the app's base theme for cross-manufacturer compatibility.\n• Added an emergency diagnostic screen in case of startup errors.\n\n--------------------\n\nITALIANO\n\nv1.8.1\n• Aggiunto il pulsante \"Tutti\" / \"Nessuno\" nella barra di selezione della sezione Stock per selezionare o deselezionare rapidamente tutti gli articoli visibili.\n\nv1.8\n• Risolto il crash all'avvio su dispositivi Android 15 e Samsung One UI (fix WindowInsetsController/DecorView).\n• Standardizzato il tema base dell'app per compatibilità tra diversi produttori.\n• Aggiunta schermata diagnostica di emergenza in caso di errore di avvio."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9/StefanNeithor-1.9.apk",
+  "changelog": "• Nuova icona app ridisegnata in stile moderno a 4 diamanti su sfondo bianco con diamante destro blu zaffiro.\n• Nuova animazione di avvio e procedura guidata al primo accesso (rotazione e zoom sul diamante blu, selezione brand, tema e API Key opzionale).\n• Supporto brand personalizzati: oltre ai 4 brand base ora puoi aggiungerne e rimuoverne altri liberamente.\n• Aggiunta barra di caricamento animata con fasi e percentuale durante l'analisi PDF di Gemini.\n• Esportazione e importazione completa delle impostazioni tramite file .conf per trasferire API Key, tema e brand su un altro dispositivo.\n• Nuovo popup aggiornamenti con changelog in primo piano e sezione apribile 'Vedi altro' per la cronologia delle versioni precedenti.",
+  "history": [
+    {
+      "version": "1.8.1",
+      "notes": "• Aggiunto il pulsante 'Tutti' / 'Nessuno' nella barra di selezione della sezione Stock per selezionare o deselezionare rapidamente tutti gli articoli visibili."
+    },
+    {
+      "version": "1.8",
+      "notes": "• Risolto il crash all'avvio su dispositivi Android 15 e Samsung One UI (fix WindowInsetsController/DecorView).\n• Standardizzato il tema base dell'app per compatibilità tra diversi produttori.\n• Aggiunta schermata diagnostica di emergenza in caso di errore di avvio."
+    }
+  ]
 }
