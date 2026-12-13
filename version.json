@@ -1,9 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.1/StefanNeithor-1.9.1.apk", 
-  "changelog": "• Aggiunto supporto foto dalla galleria nella sezione AI (in alternativa al PDF) con anteprima.\n• Aggiunto pulsante 'Scatta' per fotografare direttamente il foglio giacenze dall'app, con rotazione automatica e ottimizzazione dell'immagine.\n• Fix giacenze negative (-1 / 1-): i prodotti con quantità negativa vengono ora riconosciuti e ignorati automaticamente.\n• Fix analisi multi-brand e timeout Gemini: riscritto il prompt per estrarre correttamente qualsiasi marca (Samsung, Xiaomi, Motorola, ecc.) ed estesi timeout e limite token per fogli molto densi.",
+  "versionCode": 12,
+  "versionName": "1.9.2",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.2/StefanNeithor-1.9.2.apk",
+  "changelog": "• Refactoring strutturale dell'architettura: codice suddiviso in moduli dedicati (AI, Stock, Impostazioni, Snapshot, Aggiornamenti, Onboarding, Media e UI) per maggiore stabilità e manutenibilità.\n• Ottimizzazione gestione operazioni in background: sostituito l'esecutore a singolo thread con un thread pool parallelo per evitare attese tra anteprime foto, controllo aggiornamenti e analisi AI.\n• Attivato il sistema di logging locale (AppLogger) con tracciamento automatico di errori di rete, I/O e crash non gestiti.\n• Miglioramenti generali di reattività e gestione della memoria nel caricamento dei file.",
   "history": [
+    {
+      "version": "1.9.1",
+      "notes": "• Aggiunto supporto foto dalla galleria nella sezione AI (in alternativa al PDF) con anteprima.\n• Aggiunto pulsante 'Scatta' per fotografare direttamente il foglio giacenze dall'app, con rotazione automatica e ottimizzazione dell'immagine.\n• Fix giacenze negative (-1 / 1-): i prodotti con quantità negativa vengono ora riconosciuti e ignorati automaticamente.\n• Fix analisi multi-brand e timeout Gemini: riscritto il prompt per estrarre correttamente qualsiasi marca (Samsung, Xiaomi, Motorola, ecc.) ed estesi timeout e limite token per fogli molto densi."
+    },
     {
       "version": "1.9",
       "notes": "• Nuova icona app ridisegnata in stile moderno a 4 diamanti su sfondo bianco con diamante destro blu zaffiro.\n• Nuova animazione di avvio e procedura guidata al primo accesso (brand, tema e API Key opzionale).\n• Supporto brand personalizzati oltre ai 4 predefiniti.\n• Barra di caricamento animata con fasi e percentuale durante l'analisi Gemini.\n• Esportazione e importazione configurazione tramite file .conf.\n• Popup aggiornamenti con sezione espandibile 'Vedi altro' per le versioni precedenti."
