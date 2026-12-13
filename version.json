@@ -1,7 +1,7 @@
 {
   "versionCode": 13,
   "versionName": "1.9.3",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.3/StefanNeithor-1.9.3.apk",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.3/app-debug.apk",
   "changelog": "• Aggiunta Modalità Debug con banner diagonale rosso 'DEBUG' in alto a destra (stile Flutter/Dart) e nuova scheda 'Debug' nella barra inferiore.\n• Aggiunto ispettore dati grezzi nella scheda Debug: risposta JSON grezza di Gemini (con tempi e HTTP status), version.json OTA, SharedPreferences e dump SQLite completo.\n• Aggiunti strumenti di test e azioni forzate in Debug (controllo OTA forzato, riavvio wizard iniziale, snapshot manuale, articoli di test, pulizia cache fotocamera e simulazione errori/crash).\n• Aggiunto menu a tendina 'Impostazioni avanzate' (chiuso di default) nelle Impostazioni per attivare/disattivare Debug Mode e registrazione log senza rischi di tocchi accidentali.\n• Potenziato il sistema di log su file con tracciamento delle operazioni riuscite (OK), visualizzatore integrato, copia negli appunti, esportazione .log e pulizia file.",
   "history": [
     {
