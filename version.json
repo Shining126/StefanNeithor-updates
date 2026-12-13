@@ -1,7 +1,7 @@
 {
   "versionCode": 11,
   "versionName": "1.9.1",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.1/StefanNeithor-1.9.1.apk",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.9.1/StefanNeithor-1.9.1.apk", 
   "changelog": "• Aggiunto supporto foto dalla galleria nella sezione AI (in alternativa al PDF) con anteprima.\n• Aggiunto pulsante 'Scatta' per fotografare direttamente il foglio giacenze dall'app, con rotazione automatica e ottimizzazione dell'immagine.\n• Fix giacenze negative (-1 / 1-): i prodotti con quantità negativa vengono ora riconosciuti e ignorati automaticamente.\n• Fix analisi multi-brand e timeout Gemini: riscritto il prompt per estrarre correttamente qualsiasi marca (Samsung, Xiaomi, Motorola, ecc.) ed estesi timeout e limite token per fogli molto densi.",
   "history": [
     {
