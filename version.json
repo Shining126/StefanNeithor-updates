@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.8/StefanNeithor-1.8.apk",
-  "changelog": "• Risolto il crash all'avvio su dispositivi Android 15 e Samsung One UI (fix WindowInsetsController/DecorView).\n• Standardizzato il tema base dell'app per compatibilità tra diversi produttori.\n• Aggiunta schermata diagnostica di emergenza in caso di errore di avvio."
+  "versionCode": 9,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.8.1/StefanNeithor-1.8.1.apk",
+  "changelog": "ENGLISH\n\nv1.8.1\n• Added \"Select All\" / \"None\" button in the Stock selection bar to quickly select or deselect all visible items.\n\nv1.8\n• Fixed startup crash on Android 15 and Samsung One UI devices (WindowInsetsController/DecorView fix).\n• Standardized the app's base theme for cross-manufacturer compatibility.\n• Added an emergency diagnostic screen in case of startup errors.\n\n--------------------\n\nITALIANO\n\nv1.8.1\n• Aggiunto il pulsante \"Tutti\" / \"Nessuno\" nella barra di selezione della sezione Stock per selezionare o deselezionare rapidamente tutti gli articoli visibili.\n\nv1.8\n• Risolto il crash all'avvio su dispositivi Android 15 e Samsung One UI (fix WindowInsetsController/DecorView).\n• Standardizzato il tema base dell'app per compatibilità tra diversi produttori.\n• Aggiunta schermata diagnostica di emergenza in caso di errore di avvio."
 }
