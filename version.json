@@ -1,6 +1,6 @@
 {
   "versionCode": 6,
   "versionName": "1.6",
-  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.5/StefanNeithor-1.5.apk",
+  "apkUrl": "https://github.com/Shining126/StefanNeithor-updates/releases/download/v1.6/StefanNeithor-1.6.apk",
   "changelog": "• Aggiunto sistema di recupero Snapshot nelle Impostazioni (salvataggio automatico da PDF con data e ora, consultazione storico e ripristino).\n• Aggiunto pulsante Svuota snapshot con pulizia spazio del database.\n• Risolto il bug della tastiera che copriva il campo URL nelle Impostazioni."
 }
